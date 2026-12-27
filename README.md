@@ -1,0 +1,47 @@
+# Biodome
+
+![The Biodome title screen: a pixel art dome full of gardens, labs and crew](images/title.png)
+
+Build a sealed world, up into the glass and down into the ground. Keep the air, water, food and power in balance, keep your crew happy, then shut the airlock and see if it can live on its own.
+
+Biodome is a simulation and resource management game with the look of a mid-1990s desktop, multiple windows and all.
+
+## Download
+
+**[Download Biodome.exe](https://github.com/Meksivik/biodome-game/releases/latest/download/Biodome.exe)** for Windows 10 and 11. It is free, about 7.5 MB, and there is nothing to install.
+
+Windows may say it "protected your PC", because the file is not signed by a registered publisher. To play, choose **More info**, then **Run anyway**.
+
+## Five places to build
+
+| Site | What you are up against |
+| --- | --- |
+| Meadow | Mild air and honest sun. Start here. |
+| Desert | Baking noons, and water that slips away |
+| Sea floor | Dim light, strong currents and leaks |
+| Europa | Killing cold and almost no sun |
+| Carcass | It fell out of the dark. It is probably dead. |
+
+Each has its own weather, animals, events and music.
+
+![A dome on Europa, with quarters and heat taps dug into the ice](images/europa.png)
+
+![A dome on the Carcass, with ward lamps and ichor taps](images/carcass.png)
+
+## Controls
+
+| Input | Does |
+| --- | --- |
+| Click a plan, then click the site | Build |
+| Drag with Lift shaft or Walkway | Build several |
+| Right click or Esc | Put the tool away |
+| Drag or scroll the site | Look around |
+| Ctrl + wheel | Zoom |
+| Space, 1, 2, 3 | Pause, normal, fast, faster |
+
+## Good to know
+
+- Biodome plays offline. It draws its window with Microsoft Edge, which comes with Windows, or with Chrome if Edge is missing.
+- Saves are in `%AppData%\Biodome\saves`. Copy that folder to back them up.
+- A new version replaces the old file and keeps your saves.
+- This is an early version, so expect rough edges. If something breaks, please [open an issue](https://github.com/Meksivik/biodome-game/issues).
