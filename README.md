@@ -8,7 +8,7 @@ Biodome is a simulation and resource management game with the look of a mid-1990
 
 ## Download
 
-**[Download Biodome.exe](https://github.com/Meksivik/biodome-game/releases/latest/download/Biodome.exe)** for Windows 10 and 11. It is free, about 7.5 MB, and there is nothing to install.
+**[Download Biodome.exe](https://github.com/Meksivik/biodome-game/raw/main/Biodome.exe)** for Windows 10 and 11. It is free, about 7.5 MB, and there is nothing to install.
 
 Windows may say it "protected your PC", because the file is not signed by a registered publisher. To play, choose **More info**, then **Run anyway**.
 
@@ -43,5 +43,6 @@ Each has its own weather, animals, events and music.
 
 - Biodome plays offline. It draws its window with Microsoft Edge, which comes with Windows, or with Chrome if Edge is missing.
 - Saves are in `%AppData%\Biodome\saves`. Copy that folder to back them up.
+- `VERSION.txt` has the current version and a checksum for the download.
 - A new version replaces the old file and keeps your saves.
 - This is an early version, so expect rough edges. If something breaks, please [open an issue](https://github.com/Meksivik/biodome-game/issues).
