@@ -14,6 +14,15 @@ Windows may say it "protected your PC", because the file is not signed by a regi
 
 ## What is new
 
+**0.7.0**
+
+- Events are rewritten, with bigger stakes, exact costs and odds on every choice, and an ending you can read before the clock starts again
+- Some choices come back to you days later
+- Events can now wreck rooms, which stay useless until you repair or demolish them
+- The Carcass explains what dread is and where it is coming from
+- Sealing the dome no longer makes you rich: backers cover the bills, and your labs do the rest
+- Fixed cut-off button prices, and canteens that said they were running at 0%
+
 **0.6.0**
 
 - The ground has been redrawn on every site: real boulders, winding soil, natural pools, bones on the Carcass, and different things to dig up
