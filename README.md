@@ -12,6 +12,15 @@ I made this as a test for Claude, AI used pretty much exclusively throughout.
 
 Windows may say it "protected your PC", because the file is not signed by a registered publisher. To play, choose **More info**, then **Run anyway**.
 
+## What is new
+
+**0.6.0**
+
+- The ground has been redrawn on every site: real boulders, winding soil, natural pools, bones on the Carcass, and different things to dig up
+- Point at the ground to see what is there, and see what stone adds to the price before you build
+- Softer clouds, new trees and hills, and more depth in every room
+- Fixed weather appearing on the title screen
+
 ## Five places to build
 
 | Site | What you are up against |
