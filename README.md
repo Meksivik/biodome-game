@@ -4,7 +4,7 @@
 
 Build a sealed world, up into the glass and down into the ground. Keep the air, water, food and power in balance, keep your crew happy, then shut the airlock and see if it can live on its own.
 
-Biodome is a simulation and resource management game with the look of a mid-1990s desktop, multiple windows and all.
+I made this as a test for Claude, AI used pretty much exclusively throughout.
 
 ## Download
 
