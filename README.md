@@ -14,6 +14,11 @@ Windows may say it "protected your PC", because the file is not signed by a regi
 
 ## What is new
 
+**0.7.2**
+
+- Events, their results, discoveries and crew lines have been rewritten so they are clear about what is happening and what your choice did
+- Only the writing has changed. Costs, odds and effects are the same, and saves carry over
+
 **0.7.1**
 
 - The crew are people: names, faces, old jobs, quirks, friendships, weddings and opinions. Click anyone to meet them
@@ -24,7 +29,7 @@ Windows may say it "protected your PC", because the file is not signed by a regi
 - Life support is staffed first, and small or struggling domes find it easier to recover
 - Older saves still work, though they may be short of power at first
 
-![The crew list, showing a dentist who hums constantly](images/crew.png)
+![The crew list, showing a surveyor who is always cold](images/crew.png)
 
 **0.7.0**
 

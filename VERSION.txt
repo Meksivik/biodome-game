@@ -1,2 +1,2 @@
-Biodome 0.7.1
-SHA-256 b4e98bc5ffa59f9bfcb510784736b007798bdecbccdb6db269d33571c639392b  Biodome.exe
+Biodome 0.7.2
+SHA-256 a3e2db33e7c37dd817adfb68bc632033f1e78096503a002a592ae70c0a1ad0fa  Biodome.exe
