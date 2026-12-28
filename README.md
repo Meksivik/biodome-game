@@ -55,7 +55,7 @@ Windows may say it "protected your PC", because the file is not signed by a regi
 | Desert | Baking noons, and water that slips away |
 | Sea floor | Dim light, strong currents and leaks |
 | Europa | Killing cold and almost no sun |
-| Carcass | It fell out of the dark. It is probably dead. |
+| Carcass | The body of a giant creature. It may not be dead. |
 
 Each has its own weather, animals, events and music.
 
