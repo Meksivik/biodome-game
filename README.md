@@ -8,11 +8,23 @@ I made this as a test for Claude, AI used pretty much exclusively throughout.
 
 ## Download
 
-**[Download Biodome.exe](https://github.com/Meksivik/biodome-game/raw/main/Biodome.exe)** for Windows 10 and 11. It is free, about 7.5 MB, and there is nothing to install.
+**[Download Biodome.exe](https://github.com/Meksivik/biodome-game/raw/main/Biodome.exe)** for Windows 10 and 11. It is free, about 7.6 MB, and there is nothing to install.
 
 Windows may say it "protected your PC", because the file is not signed by a registered publisher. To play, choose **More info**, then **Run anyway**.
 
 ## What is new
+
+**0.7.1**
+
+- The crew are people: names, faces, old jobs, quirks, friendships, weddings and opinions. Click anyone to meet them
+- Events happen to someone in particular. Deaths are rare, and every risky choice says so first
+- Digging is worth it: build off the lift at any depth, open mines and glowing grottos, and find what is buried at B3, B6 and B9
+- Power is a real trade: rooms that go anywhere are hungry, and rooms that need sunlight, depth or an aquifer run on very little
+- New biogas burner, and a power report that shows what is using the most
+- Life support is staffed first, and small or struggling domes find it easier to recover
+- Older saves still work, though they may be short of power at first
+
+![The crew list, showing a dentist who hums constantly](images/crew.png)
 
 **0.7.0**
 
